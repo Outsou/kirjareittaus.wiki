@@ -1,0 +1,1 @@
+Kirjareittaus on sovellus, jossa käyttäjät voivat arvostella, kommentoida ja suositella kirjoja.
